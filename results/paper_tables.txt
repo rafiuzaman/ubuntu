@@ -1,0 +1,78 @@
+channel selection of the model equals the stored runs: 1431 blocks
+S10, 200 Mb/s: one by one 153.2, after the cut 66.6, loss 56.5% (47.6 to 65.5), worse in 30 of 30, p=1.9e-09
+mean speed, 200 Mb/s: one by one 187.4, after the cut 160.6, loss 14.3% (12.8 to 15.9), worse in 30 of 30, p=1.9e-09
+evening downloads: one by one 550.7, after the cut 486.8, loss 11.6% (4.7 to 18.5), worse in 22 of 30, p=0.002
+
+S10
+  least busy block 66.59
+  0: 153.2, minus least busy block +86.6 (+72.9 to +100.3), Holm p=1.3e-08, recovery 100% (100 to 100) -> solves it
+  2: 11.7, minus least busy block -54.9 (-63.4 to -46.3), Holm p=1.3e-08, recovery -63% (-82 to -49) -> worse
+  3: 90.3, minus least busy block +23.7 (+11.0 to +36.4), Holm p=0.0016, recovery 27% (15 to 38) -> no clear help
+  4: 83.4, minus least busy block +16.8 (+5.7 to +27.9), Holm p=0.0054, recovery 19% (8 to 31) -> no clear help
+  5: 14.8, minus least busy block -51.7 (-60.6 to -42.9), Holm p=1.3e-08, recovery -60% (-78 to -45) -> worse
+  6: 138.4, minus least busy block +71.8 (+60.2 to +83.3), Holm p=1.3e-08, recovery 83% (72 to 97) -> helps
+  7: 139.7, minus least busy block +73.1 (+62.0 to +84.3), Holm p=1.3e-08, recovery 84% (72 to 101) -> helps
+  added:
+  5c: 160.9, minus least busy block +94.3 (+83.7 to +104.9), Holm p=1.9e-09, recovery 109% (98 to 122) -> solves it
+
+mean
+  least busy block 160.57
+  0: 187.4, minus least busy block +26.9 (+23.9 to +29.8), Holm p=1.3e-08, recovery 100% (100 to 100) -> solves it
+  2: 96.9, minus least busy block -63.7 (-67.3 to -60.1), Holm p=1.3e-08, recovery -237% (-277 to -205) -> worse
+  3: 170.2, minus least busy block +9.6 (+5.8 to +13.5), Holm p=8.8e-05, recovery 36% (24 to 47) -> helps
+  4: 167.8, minus least busy block +7.2 (+3.5 to +11.0), Holm p=0.00095, recovery 27% (15 to 38) -> no clear help
+  5: 119.3, minus least busy block -41.3 (-47.0 to -35.5), Holm p=1.3e-08, recovery -154% (-187 to -125) -> worse
+  6: 184.2, minus least busy block +23.6 (+20.3 to +26.9), Holm p=1.3e-08, recovery 88% (81 to 94) -> helps
+  7: 184.7, minus least busy block +24.2 (+21.7 to +26.7), Holm p=1.3e-08, recovery 90% (83 to 98) -> helps
+  added:
+  5c: 189.1, minus least busy block +28.5 (+25.7 to +31.3), Holm p=1.9e-09, recovery 106% (100 to 113) -> solves it
+
+below20
+  least busy block 2.75
+  0: 0.2, minus least busy block -2.5 (-3.3 to -1.7), Holm p=2e-05, recovery 100% (100 to 100) -> solves it
+  2: 16.6, minus least busy block +13.8 (+12.6 to +15.1), Holm p=1.3e-08, recovery -553% (-829 to -410) -> worse
+  3: 1.2, minus least busy block -1.5 (-2.7 to -0.3), Holm p=0.021, recovery 60% (19 to 86) -> helps
+  4: 1.2, minus least busy block -1.6 (-2.5 to -0.7), Holm p=0.0059, recovery 63% (36 to 85) -> helps
+  5: 15.6, minus least busy block +12.8 (+10.5 to +15.2), Holm p=1.3e-08, recovery -513% (-795 to -361) -> worse
+  6: 0.2, minus least busy block -2.6 (-3.3 to -1.8), Holm p=4.8e-06, recovery 103% (90 to 122) -> solves it
+  7: 0.2, minus least busy block -2.6 (-3.4 to -1.8), Holm p=4.8e-06, recovery 103% (93 to 118) -> solves it
+  added:
+  5c: 0.2, minus least busy block -2.5 (-3.3 to -1.7), Holm p=3.8e-06, recovery 100% (84 to 119) -> solves it
+
+downloads
+  least busy block 486.81
+  0: 550.7, minus least busy block +63.8 (+26.1 to +101.6), Holm p=0.0061, recovery 100% (100 to 100) -> solves it
+  2: 246.3, minus least busy block -240.5 (-268.2 to -212.8), Holm p=1.3e-08, recovery -377% (-942 to -219) -> worse
+  3: 500.7, minus least busy block +13.9 (-9.9 to +37.6), Holm p=0.41, recovery 22% (-18 to 62) -> no clear help
+  4: 485.7, minus least busy block -1.1 (-31.2 to +29.0), Holm p=1, recovery -2% (-91 to 31) -> no clear help
+  5: 349.0, minus least busy block -137.8 (-170.8 to -104.9), Holm p=2.1e-07, recovery -216% (-573 to -113) -> worse
+  6: 551.4, minus least busy block +64.6 (+34.6 to +94.6), Holm p=0.00062, recovery 101% (59 to 199) -> helps
+  7: 554.5, minus least busy block +67.7 (+33.5 to +101.9), Holm p=0.0035, recovery 106% (66 to 182) -> helps
+  added:
+  5c: 563.5, minus least busy block +76.7 (+46.0 to +107.3), Holm p=5.6e-05, recovery 120% (79 to 224) -> solves it
+
+second look minus random wait: 1.35 +- 13.33
+median home {'0': 199.9, '1': 195.1, '2': 84.9, '3': 198.4, '4': 197.8, '5': 129.1, '5c': 199.9, '6': 199.8, '7': 199.8}
+slowest download {'0': 226.0, '1': 138.0, '2': 24.0, '3': 146.0, '4': 155.0, '5': 33.0, '5c': 224.0, '6': 212.0, '7': 221.0}
+minutes without Wi-Fi, mean {'0': 0.9, '1': 1.1, '2': 0.2, '3': 0.7, '4': 0.0, '5': 3.0, '5c': 1.5, '6': 5.9, '7': 2.5}
+routers per block {'0': [7.6, 7.2, 6.9, 6.3, 6.2, 5.8], '1': [3.8, 8.9, 8.1, 8.8, 8.0, 2.4], '5': [3.2, 7.5, 10.9, 9.1, 6.8, 2.5]} fullest {'0': 8.0, '1': 12.3, '5': 22.5} emptiest {'0': 5.4, '1': 2.3, '5': 0.1}
+home values that are exactly zero: 35 of 21600
+
+Lower load (added)
+r100 S10: one by one 99.7, after the cut 92.8, loss 6.9% (3.2 to 10.6), worse in 28 of 30, p=9.3e-09
+r100 mean: one by one 99.7, after the cut 96.7, loss 3.0% (2.1 to 4.0), worse in 29 of 30, p=2.6e-08
+r100 5c: 99.8, minus least busy block +7.0 (+3.2 to +10.7), Holm p=5.6e-09, recovery 101% (100 to 102) -> solves it
+r100 6: 99.8, minus least busy block +6.9 (+3.2 to +10.7), Holm p=5.6e-09, recovery 100% (99 to 102) -> solves it
+r100 7: 99.7, minus least busy block +6.9 (+3.1 to +10.6), Holm p=5.6e-09, recovery 100% (98 to 101) -> solves it
+r50 S10: one by one 49.9, after the cut 49.9, loss 0.1% (0.0 to 0.2), worse in 21 of 30, p=0.0099
+r50 mean: one by one 50.0, after the cut 50.0, loss 0.0% (-0.1 to 0.1), worse in 10 of 30, p=0.33
+
+Share of homes that select again (added)
+% 25: 113.2, minus least busy block +46.6 (+34.8 to +58.5), Holm p=1.3e-08, recovery 54% (42 to 67) -> helps
+% 50: 146.4, minus least busy block +79.8 (+67.7 to +92.0), Holm p=5.6e-09, recovery 92% (81 to 105) -> solves it
+% 75: 164.0, minus least busy block +97.4 (+87.9 to +106.9), Holm p=5.6e-09, recovery 112% (100 to 129) -> solves it
+25%: homes that keep their block, S10 +34.3 +- 10.1
+50%: homes that keep their block, S10 +54.0 +- 10.7
+75%: homes that keep their block, S10 +63.6 +- 21.0
+
+pilot test, 20 other buildings, S10: one by one 161.6, after the cut 73.4, loss 54.6% (44.3 to 64.9), worse in 20 of 20, p=1.9e-06
