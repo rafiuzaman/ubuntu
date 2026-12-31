@@ -7,10 +7,10 @@ The study measures the loss of speed for 40 homes on the 5 GHz band and compares
 ## Contents
 | Folder | What it holds |
 |---|---|
-| `model/` | `buildings.py`: random buildings, start of the routers, scans, radar checks and channel selection. `indset.cpp`: the air-time model (Section 4 of the paper and Online Resource 1). |
+| `model/` | `buildings.py`: random buildings, start of the routers, scans, radar checks and channel selection. `indset.cpp`: the air-time model (Section 4 of the paper and `results/Air_time_model_settings.pdf`). |
 | `src/` | `apt.cc`: the ns-3.48 program of all runs. `apt-stay.cc`: the same, but clients never leave their router (used to repeat the 34 runs with a home at zero). ns-3 itself is unmodified. |
 | `runs/` | One archive per part, one text file per run. `F`: the planned study (2,502 runs). `G`: periodic selection at a random moment (360, added). `extra`: 100 and 50 Mb/s per home, and 25, 50 or 75% of the homes selecting again (1,800, added). `pilot`: the test on 20 other buildings (480). `repaired`: runs with `apt-stay.cc`. |
-| `results/` | `paper_tables.txt` and `positions.txt`: the numbers of the paper. `airtime_model.csv`: air-time model, one row per building, behavior and setting. Result plots and Online Resource 1. |
+| `results/` | `paper_tables.txt` and `positions.txt`: the numbers of the paper. `airtime_model.csv`: air-time model, one row per building, behavior and setting. Two result plots of the paper and `Air_time_model_settings.pdf`: the air-time model with further settings. |
 | `tools/` | Unpack the runs, make the input file of any run, repeat a run and compare it. |
 | `analysis/` | `paper_tables.py`, `paper_figures.py`, and `positions.py` (distribution of the speeds, routers per block and position of the slow homes; made after the results were known). |
 

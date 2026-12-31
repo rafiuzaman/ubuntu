@@ -1,4 +1,4 @@
-"""Result plots of the paper (Figs. 3 and 5): python3 paper_figures.py [OUTDIR]"""
+"""Result plots of the paper (speed per behavior; load and share of routers): python3 paper_figures.py [OUTDIR]"""
 import sys, os
 import paper_tables as Fk
 import numpy as np, matplotlib as mpl; mpl.use('Agg'); import matplotlib.pyplot as plt
